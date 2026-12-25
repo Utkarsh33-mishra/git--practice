@@ -1,1 +1,3 @@
 Hello Git
+hey wht's up dude just practice git to make easy workflow.
+
